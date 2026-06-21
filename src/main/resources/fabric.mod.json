@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "chat-loger",
+	"version": "${version}",
+	"name": "Chat loger",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/chat-loger/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"qiqibao.chatloger.ChatLoger"
+		],
+		"client": [
+			"qiqibao.chatloger.client.ChatLogerClient"
+		],
+		"modmenu": [
+			"qiqibao.chatloger.client.ChatLogerModMenu"
+		]
+	},
+	"mixins": [
+		"chat-loger.mixins.json",
+		{
+			"config": "chat-loger.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"yet_another_config_lib_v3": "*"
+	}
+}
